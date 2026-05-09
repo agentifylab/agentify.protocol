@@ -1,0 +1,25 @@
+[toolchain]
+anchor_version = "0.31.0"
+
+[features]
+seeds = true
+skip-lint = false
+
+[programs.localnet]
+agentify = "BC1ZLZZiL2WrE2owNg5DP9qonGohKeXqDa1bU9vR4bKA"
+
+[programs.devnet]
+agentify = "BC1ZLZZiL2WrE2owNg5DP9qonGohKeXqDa1bU9vR4bKA"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "devnet"
+wallet = "~/Desktop/agentify-wallet/deploy-wallet.json"
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
+
+[workspace]
+members = ["programs/agentify"]
